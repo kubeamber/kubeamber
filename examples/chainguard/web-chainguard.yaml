@@ -19,7 +19,7 @@ spec:
         runAsNonRoot: true
       containers:
         - name: web
-          image: cgr.dev/chainguard/nginx:latest@sha256:16d0e55ffe62f55744d9b903d8eb57e533d0f660332a9fbb967d78b4e77c8bdb
+          image: cgr.dev/chainguard/nginx:latest@sha256:d3a7b97eb956c84b4818456e886afa019629f66b0dee9265ce5fd78c8fbec714
           ports:
             - containerPort: 8080
           resources:
